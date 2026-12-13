@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Please cite this software and the associated study when using this workflow."
+type: software
+title: "Longitudinal clinical and microbiological history for drug-specific resistance prediction in respiratory Pseudomonas aeruginosa"
+version: "1.0.0"
+repository-code: "https://github.com/Docterfanzhaokun/pa-ast-history"
+authors:
+  - family-names: Yi
+    given-names: Ru-qin
+  - family-names: Li
+    given-names: Cheng-En
+  - family-names: Shen
+    given-names: Ying-ying
+  - family-names: Chen
+    given-names: Wei
+  - family-names: Zhang
+    given-names: Zhi-rong
+  - family-names: Fan
+    given-names: Zhao-kun
+keywords:
+  - antimicrobial resistance
+  - external validation
+  - clinical prediction
+  - reproducible research

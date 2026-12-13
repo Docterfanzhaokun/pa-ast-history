@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "input_type": "synthetic post-extraction tables",
+  "patient_count_per_cohort": 45,
+  "index_events_per_cohort": 90,
+  "candidate_drugs_in_matrix": 8,
+  "features_per_model": [
+    7,
+    42,
+    56,
+    68,
+    69
+  ],
+  "example_model_drug": "ciprofloxacin",
+  "development_folds": 5,
+  "evaluation_cohorts": 3,
+  "model_and_comparator_rows": 21,
+  "synthetic_bootstrap_resamples": 20,
+  "bootstrap_interval_rows": 75,
+  "bootstrap_contrast_rows": 54
+}

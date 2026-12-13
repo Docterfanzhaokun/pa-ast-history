@@ -1,0 +1,70 @@
+﻿block,feature_name,definition,missing_semantics,time_anchor,recommended_encoding
+A,age_group,Age category harmonised across all three sources.,Unknown remains an explicit category if observed.,strictly_before_or_known_at_t0,categorical
+A,sex,Sex recorded at the index time.,Unknown remains an explicit category.,strictly_before_or_known_at_t0,categorical
+A,event_sequence_all,Sequence of the current culture among eligible respiratory P. aeruginosa cultures.,Original source sequence used in the model.,specimen_or_order_sequence_positive_result_availability_unverified,numeric_history
+A,days_since_previous_pa,Days since the previous eligible respiratory P. aeruginosa culture.,Missing when the preceding date is unavailable.,specimen_or_order_sequence_positive_result_availability_unverified,numeric_history
+C,ast__prior_ast_event_count__30d,Number of same-drug results across organisms (30 days).,Zero if no result was recorded.,pre_index_result_time_proxy,numeric_or_categorical_history
+C,ast__prior_ast_event_count__365d,Number of same-drug results across organisms (365 days).,Zero if no result was recorded.,pre_index_result_time_proxy,numeric_or_categorical_history
+C,ast__prior_ast_event_count__90d,Number of same-drug results across organisms (90 days).,Zero if no result was recorded.,pre_index_result_time_proxy,numeric_or_categorical_history
+C,ast__prior_ast_event_count__all_prior,Number of same-drug results across organisms (all prior records).,Zero if no result was recorded.,pre_index_result_time_proxy,numeric_or_categorical_history
+C,ast__prior_ast_r_count__30d,Number of resistant same-drug results across organisms (30 days).,Zero if no resistant result was recorded.,pre_index_result_time_proxy,numeric_or_categorical_history
+C,ast__prior_ast_r_count__365d,Number of resistant same-drug results across organisms (365 days).,Zero if no resistant result was recorded.,pre_index_result_time_proxy,numeric_or_categorical_history
+C,ast__prior_ast_r_count__90d,Number of resistant same-drug results across organisms (90 days).,Zero if no resistant result was recorded.,pre_index_result_time_proxy,numeric_or_categorical_history
+C,ast__prior_ast_r_count__all_prior,Number of resistant same-drug results across organisms (all prior records).,Zero if no resistant result was recorded.,pre_index_result_time_proxy,numeric_or_categorical_history
+C,ast__prior_ast_r_rate__30d,Proportion resistant among same-drug results across organisms (30 days).,Undefined without prior results.,pre_index_result_time_proxy,numeric_or_categorical_history
+C,ast__prior_ast_r_rate__365d,Proportion resistant among same-drug results across organisms (365 days).,Undefined without prior results.,pre_index_result_time_proxy,numeric_or_categorical_history
+C,ast__prior_ast_r_rate__90d,Proportion resistant among same-drug results across organisms (90 days).,Undefined without prior results.,pre_index_result_time_proxy,numeric_or_categorical_history
+C,ast__prior_ast_r_rate__all_prior,Proportion resistant among same-drug results across organisms (all prior records).,Undefined without prior results.,pre_index_result_time_proxy,numeric_or_categorical_history
+D,ast__prior_pa_ast_event_count__30d,Number of same-drug results for P. aeruginosa (30 days).,Zero if no result was recorded.,pre_index_result_time_proxy,numeric_or_categorical_history
+D,ast__prior_pa_ast_event_count__365d,Number of same-drug results for P. aeruginosa (365 days).,Zero if no result was recorded.,pre_index_result_time_proxy,numeric_or_categorical_history
+D,ast__prior_pa_ast_event_count__90d,Number of same-drug results for P. aeruginosa (90 days).,Zero if no result was recorded.,pre_index_result_time_proxy,numeric_or_categorical_history
+D,ast__prior_pa_ast_event_count__all_prior,Number of same-drug results for P. aeruginosa (all prior records).,Zero if no result was recorded.,pre_index_result_time_proxy,numeric_or_categorical_history
+D,ast__prior_pa_ast_r_count__30d,Number of resistant same-drug results for P. aeruginosa (30 days).,Zero if no resistant result was recorded.,pre_index_result_time_proxy,numeric_or_categorical_history
+D,ast__prior_pa_ast_r_count__365d,Number of resistant same-drug results for P. aeruginosa (365 days).,Zero if no resistant result was recorded.,pre_index_result_time_proxy,numeric_or_categorical_history
+D,ast__prior_pa_ast_r_count__90d,Number of resistant same-drug results for P. aeruginosa (90 days).,Zero if no resistant result was recorded.,pre_index_result_time_proxy,numeric_or_categorical_history
+D,ast__prior_pa_ast_r_count__all_prior,Number of resistant same-drug results for P. aeruginosa (all prior records).,Zero if no resistant result was recorded.,pre_index_result_time_proxy,numeric_or_categorical_history
+D,ast__prior_pa_ast_r_rate__30d,Proportion resistant among same-drug results for P. aeruginosa (30 days).,Undefined without prior results.,pre_index_result_time_proxy,numeric_or_categorical_history
+D,ast__prior_pa_ast_r_rate__365d,Proportion resistant among same-drug results for P. aeruginosa (365 days).,Undefined without prior results.,pre_index_result_time_proxy,numeric_or_categorical_history
+D,ast__prior_pa_ast_r_rate__90d,Proportion resistant among same-drug results for P. aeruginosa (90 days).,Undefined without prior results.,pre_index_result_time_proxy,numeric_or_categorical_history
+D,ast__prior_pa_ast_r_rate__all_prior,Proportion resistant among same-drug results for P. aeruginosa (all prior records).,Undefined without prior results.,pre_index_result_time_proxy,numeric_or_categorical_history
+C,ast__days_since_last,Days since the latest eligible same-drug result across organisms.,Undefined without prior results.,pre_index_result_time_proxy,numeric_or_categorical_history
+C,ast__last_result,Latest eligible same-drug result across organisms.,A separate category denotes no record.,pre_index_result_time_proxy,numeric_or_categorical_history
+E,ast__last_pa_result,P. aeruginosa category in the latest eligible same-drug record.,Absent if that record lacks P. aeruginosa or no record exists.,pre_index_result_time_proxy,numeric_or_categorical_history
+B,abx_any__aminoglycoside__30d,Any recorded exposure to aminoglycosides (30 days).,Zero if no exposure was recorded.,pre_index_exposure_window,numeric_history
+B,abx_any__aminoglycoside__365d,Any recorded exposure to aminoglycosides (365 days).,Zero if no exposure was recorded.,pre_index_exposure_window,numeric_history
+B,abx_any__aminoglycoside__90d,Any recorded exposure to aminoglycosides (90 days).,Zero if no exposure was recorded.,pre_index_exposure_window,numeric_history
+B,abx_any__aminoglycoside__all_prior,Any recorded exposure to aminoglycosides (all prior records).,Zero if no exposure was recorded.,pre_index_exposure_window,numeric_history
+B,abx_any__anti_mrsa__30d,Any recorded exposure to anti-MRSA agents (30 days).,Zero if no exposure was recorded.,pre_index_exposure_window,numeric_history
+B,abx_any__anti_mrsa__365d,Any recorded exposure to anti-MRSA agents (365 days).,Zero if no exposure was recorded.,pre_index_exposure_window,numeric_history
+B,abx_any__anti_mrsa__90d,Any recorded exposure to anti-MRSA agents (90 days).,Zero if no exposure was recorded.,pre_index_exposure_window,numeric_history
+B,abx_any__anti_mrsa__all_prior,Any recorded exposure to anti-MRSA agents (all prior records).,Zero if no exposure was recorded.,pre_index_exposure_window,numeric_history
+B,abx_any__antipseudomonal_beta_lactam__30d,Any recorded exposure to antipseudomonal β-lactams (30 days).,Zero if no exposure was recorded.,pre_index_exposure_window,numeric_history
+B,abx_any__antipseudomonal_beta_lactam__365d,Any recorded exposure to antipseudomonal β-lactams (365 days).,Zero if no exposure was recorded.,pre_index_exposure_window,numeric_history
+B,abx_any__antipseudomonal_beta_lactam__90d,Any recorded exposure to antipseudomonal β-lactams (90 days).,Zero if no exposure was recorded.,pre_index_exposure_window,numeric_history
+B,abx_any__antipseudomonal_beta_lactam__all_prior,Any recorded exposure to antipseudomonal β-lactams (all prior records).,Zero if no exposure was recorded.,pre_index_exposure_window,numeric_history
+B,abx_any__any_recorded_antimicrobial__30d,Any recorded exposure to any antimicrobial (30 days).,Zero if no exposure was recorded.,pre_index_exposure_window,numeric_history
+B,abx_any__any_recorded_antimicrobial__365d,Any recorded exposure to any antimicrobial (365 days).,Zero if no exposure was recorded.,pre_index_exposure_window,numeric_history
+B,abx_any__any_recorded_antimicrobial__90d,Any recorded exposure to any antimicrobial (90 days).,Zero if no exposure was recorded.,pre_index_exposure_window,numeric_history
+B,abx_any__any_recorded_antimicrobial__all_prior,Any recorded exposure to any antimicrobial (all prior records).,Zero if no exposure was recorded.,pre_index_exposure_window,numeric_history
+B,abx_any__carbapenem__30d,Any recorded exposure to carbapenems (30 days).,Zero if no exposure was recorded.,pre_index_exposure_window,numeric_history
+B,abx_any__carbapenem__365d,Any recorded exposure to carbapenems (365 days).,Zero if no exposure was recorded.,pre_index_exposure_window,numeric_history
+B,abx_any__carbapenem__90d,Any recorded exposure to carbapenems (90 days).,Zero if no exposure was recorded.,pre_index_exposure_window,numeric_history
+B,abx_any__carbapenem__all_prior,Any recorded exposure to carbapenems (all prior records).,Zero if no exposure was recorded.,pre_index_exposure_window,numeric_history
+B,abx_any__fluoroquinolone__30d,Any recorded exposure to fluoroquinolones (30 days).,Zero if no exposure was recorded.,pre_index_exposure_window,numeric_history
+B,abx_any__fluoroquinolone__365d,Any recorded exposure to fluoroquinolones (365 days).,Zero if no exposure was recorded.,pre_index_exposure_window,numeric_history
+B,abx_any__fluoroquinolone__90d,Any recorded exposure to fluoroquinolones (90 days).,Zero if no exposure was recorded.,pre_index_exposure_window,numeric_history
+B,abx_any__fluoroquinolone__all_prior,Any recorded exposure to fluoroquinolones (all prior records).,Zero if no exposure was recorded.,pre_index_exposure_window,numeric_history
+B,abx_days_since_last__aminoglycoside,Days since last recorded exposure to aminoglycosides.,Undefined without prior exposure.,pre_index_last_dose_or_eligible_start,numeric_history
+B,abx_days_since_last__anti_mrsa,Days since last recorded exposure to anti-MRSA agents.,Undefined without prior exposure.,pre_index_last_dose_or_eligible_start,numeric_history
+B,abx_days_since_last__antipseudomonal_beta_lactam,Days since last recorded exposure to antipseudomonal β-lactams.,Undefined without prior exposure.,pre_index_last_dose_or_eligible_start,numeric_history
+B,abx_days_since_last__any_recorded_antimicrobial,Days since last recorded exposure to any antimicrobial.,Undefined without prior exposure.,pre_index_last_dose_or_eligible_start,numeric_history
+B,abx_days_since_last__carbapenem,Days since last recorded exposure to carbapenems.,Undefined without prior exposure.,pre_index_last_dose_or_eligible_start,numeric_history
+B,abx_days_since_last__fluoroquinolone,Days since last recorded exposure to fluoroquinolones.,Undefined without prior exposure.,pre_index_last_dose_or_eligible_start,numeric_history
+A,prior_pa_culture_any,Indicator of an earlier culture in the eligible respiratory P. aeruginosa sequence.,Zero indicates no earlier eligible culture in the source sequence.,specimen_or_order_sequence_positive_result_availability_unverified,numeric_history
+A,days_since_previous_pa_missing,Indicator of missing days since the previous eligible culture.,One indicates missing culture recency.,specimen_or_order_sequence_positive_result_availability_unverified,numeric_history
+A,setting_harmonized,"Care setting at the index time, mapped to inpatient, outpatient_or_unlinked, emergency_or_urgent, or unknown.",Unknown remains an explicit category.,strictly_before_or_known_at_t0,categorical
+B,abx_same_drug_any__30d,Any recorded exposure to the target antibiotic (30 days).,Zero if no exposure was recorded.,pre_index_exposure_window,numeric_history
+B,abx_same_drug_any__90d,Any recorded exposure to the target antibiotic (90 days).,Zero if no exposure was recorded.,pre_index_exposure_window,numeric_history
+B,abx_same_drug_any__365d,Any recorded exposure to the target antibiotic (365 days).,Zero if no exposure was recorded.,pre_index_exposure_window,numeric_history
+B,abx_same_drug_any__all_prior,Any recorded exposure to the target antibiotic (all prior records).,Zero if no exposure was recorded.,pre_index_exposure_window,numeric_history
+B,abx_same_drug_days_since_last,Days since last recorded exposure to the target antibiotic.,Undefined without prior exposure.,pre_index_last_dose_or_eligible_start,numeric_history
